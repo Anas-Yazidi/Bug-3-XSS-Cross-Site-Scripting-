@@ -1,1 +1,2 @@
-# Bug-3-XSS-Cross-Site-Scripting-
+ • Bug #3 : XSS (Cross Site Scripting) •
+ 
